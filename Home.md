@@ -77,4 +77,3 @@ CRUD=CRUD=CRUD=CRUD
 </pre>
 
 <p>Where <em>errors</em> is a list or array of error objects composed of "Error Object or Field Name" and "Error Message" while <em>contents</em> is a list or array of returned response objects.</p>
-<p>For further reading click <a href="#">here</a>.</p>
