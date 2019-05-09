@@ -1,4 +1,5 @@
 <h1>WindnTrees</h1>
+<h2>CRUD=CRUD</h2>
 <p>WindnTrees <a href="#">CRUDS</a> is a front-end <code>http</code> request, response and related content processing javascript library that integrates with <a href="#">Observers</a> to synchronize data between source and view objects. <a href="#">CRUDS</a> follow create, read, update and delete (CRUD) data extraction, editing, deletion and saving design pattern.</p>
 <p><a href="#">CRUDS</a> utilize <a href="#">CRUDController</a> to extract content data from a data source or <a href="#">CRUDSource</a> and processes response with <a href="#">CRUDProcessor</a> to produce typed objects based on content type. <a href="#">Observers</a> take these typed objects and present them in their appropriate views. </p>
 <p><a href="#">CRUDS</a> simplify the process of data extraction, processing and presentation.</p>
@@ -35,7 +36,7 @@
 <li><a href="#">CRUDConsumer</a></li>
 </ol>
 
-<h2>CRUD2CRUD / CRUD=CRUD Architecture</h2>
+<h2>CRUD=CRUD Architecture</h2>
 <p>WindnTrees implements CRUD 2 CRUD application architecture where server side publish services in terms of CRUD controllers and the client side consumes those services using CRUD controllers.</p>
 
 <pre>
@@ -46,6 +47,9 @@ CRUDSource(s) --- CRUDController(s) -- CRUDProcessor(s) --- CRUDService(s)
 
 [Client Side]
 CRUDSource(s) --- CRUDController(s) -- CRUDProcessor(s) --- CRUDConsumer(s)
+
+[CRUD=CRUD]
+CRUD=CRUD=CRUD=CRUD
 </pre>
 
 
