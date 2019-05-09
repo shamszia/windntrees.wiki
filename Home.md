@@ -63,7 +63,7 @@ CRUD=CRUD=CRUD=CRUD
 <p><a href="#">CRUDProcessor</a> component operates on top of a <a href="#">CRUDController</a> and is responsible for data processing and reporting to other components. Usually a <a href="#">CRUDProcessor</a> deals with a <a href="#">CRUDController</a> and a <a href="#">CRUDSource</a> or a <a href="#">CRUDConsumer</a>.</p>
 
 <h3>CRUDConsumer</h3>
-<p><a href="#">CRUDConsumer</a> is a component that consumes data or information reported by either <a href="#">CRUDController</a> or <a href="#">CRUDProcessor</a>. If <a href="#">CRUDConsumer</a> offer CRUD services to other components then it also forms a <a href="#">CRUDSource</a> of itself.</p>
+<p><a href="#">CRUDConsumer</a> is a component that consumes data or information published by either <a href="#">CRUDController</a> or <a href="#">CRUDProcessor</a>. If <a href="#">CRUDConsumer</a> offers CRUD services to other components then consumer also forms a <a href="#">CRUDSource</a> of itself.</p>
 
 <h2>Dependencies</h2>
 <p><a href="#">CRUDS</a> is developed to be open and independent library, its functionality can be extended or customized for content extraction, processing and presentation.</p>
